@@ -1,0 +1,250 @@
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f4f6f9;
+  color: #1f2937;
+}
+
+/* Fixed Side Navigation (not covering page content)*/
+.sidenav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 180px;
+  height: 100%;
+  background-color: #111827;
+  padding-top: 24px;
+  box-sizing: border-box;
+}
+
+.sidenav a {
+  display: block;
+  padding: 12px 20px;
+  color: #f9fafb;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.sidenav a:hover {
+  background-color: #ef4444;
+  color: #ffffff;
+}
+
+.page-wrapper {
+  margin-left: 180px;
+}
+
+/* Banner with centered semi-transparent overlay */
+.hero-banner {
+  position: relative;
+}
+
+.hero-banner img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: rgba(17, 24, 39, 0.72);
+  color: #ffffff;
+  padding: 20px 28px;
+  border-radius: 8px;
+  text-align: center;
+  max-width: 80%;
+}
+
+.hero-overlay h1 {
+  margin: 0 0 8px 0;
+}
+
+.hero-overlay p {
+  margin: 0;
+}
+
+/* Content sections */
+.content-section {
+  padding: 28px;
+  max-width: 900px;
+}
+
+/* Profile Card */
+.profile-card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 24px;
+  max-width: 340px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #ef4444;
+  margin-bottom: 12px;
+}
+
+.role {
+  color: #ef4444;
+  font-weight: bold;
+  margin: 4px 0 10px 0;
+}
+
+.bio {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #4b5563;
+}
+
+.social-links {
+  margin: 14px 0;
+}
+
+.social-links a {
+  margin: 0 8px;
+  color: #111827;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.social-links a:hover {
+  color: #ef4444;
+  text-decoration: underline;
+}
+
+button {
+  background-color: #ef4444;
+  color: #ffffff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #b91c1c;
+}
+
+#contactInfo {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #111827;
+  font-weight: bold;
+}
+
+/* Progress Bar above Form */
+.form-progress-wrap {
+  margin-bottom: 14px;
+}
+
+.form-progress-container {
+  width: 100%;
+  height: 22px;
+  background-color: #e5e7eb;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.form-progress-bar {
+  height: 100%;
+  width: 0%;
+  background-color: #16a34a;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: bold;
+  line-height: 22px;
+  text-align: center;
+  transition: width 0.2s ease;
+}
+
+#formProgressStatus {
+  margin: 6px 0 0 0;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* Sign-up Form over Background Image */
+.form-bg {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url("joinbg.jpeg");
+  background-size: cover;
+  background-position: center;
+  padding: 32px;
+  border-radius: 10px;
+}
+
+.signup-form {
+  background-color: rgba(255, 255, 255, 0.94);
+  padding: 24px;
+  border-radius: 8px;
+  max-width: 460px;
+}
+
+.form-group {
+  margin-bottom: 14px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 9px 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  box-sizing: border-box;
+  font-size: 14px;
+}
+
+#submitFeedback {
+  margin-top: 12px;
+  font-weight: bold;
+  color: #15803d;
+}
+
+/* Responsive Media Query for Screens Narrower than 768px */
+@media (max-width: 767px) {
+  .sidenav {
+    width: 125px;
+  }
+
+  .sidenav a {
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+
+  .page-wrapper {
+    margin-left: 125px;
+  }
+
+  .content-section {
+    padding: 18px 14px;
+  }
+
+  .form-bg {
+    padding: 14px;
+  }
+
+  .signup-form {
+    padding: 16px;
+  }
+}
