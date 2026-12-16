@@ -1,0 +1,61 @@
+/* Theme overrides */
+:root {
+  --bs-primary: #FF5722;
+  --bs-primary-rgb: 255, 87, 34;
+  --bs-body-font-family: Arial, sans-serif;
+}
+
+body {
+  font-family: var(--bs-body-font-family);
+}
+
+h1, h2, h3, .navbar-brand {
+  font-family: "Poppins", sans-serif;
+}
+
+p {
+  line-height: 1.6;
+}
+
+/* Navbar & active link */
+.navbar-brand {
+  font-size: 1.4rem;
+  text-align: center;
+}
+
+.nav-link.active {
+  color: #ffc107;
+  font-weight: bold;
+}
+
+/* Header cover background */
+.hero-banner {
+  background: linear-gradient(to right, #31106e, #6d28d9);
+  background-size: cover;
+}
+
+/* Cards & hover effect */
+.card {
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+
+.card:hover {
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.prod-img {
+  height: 140px;
+}
+
+.p1 { background: linear-gradient(to right, #7c3aed, #2563eb); }
+.p2 { background: linear-gradient(to right, #f59e0b, #9333ea); }
+.p3 { background: linear-gradient(to right, #6366f1, #1e1b4b); }
+
+/* Footer */
+footer {
+  background-color: #212529;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
